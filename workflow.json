@@ -1,0 +1,42 @@
+{
+  "name": "Content Idea Generator — 100% Free APIs v4",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "64935504-86c9-4e75-84c0-4f28e582b387",
+      "name": "Daily Cron Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -944,
+        352
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false,
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "990dc240-7a48-48ab-bc6b-f371ae52794a",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "6c29a55ec07de6c692291602f48a26f9f8147d2c74d6327f6a56533832d4490e"
+  },
+  "id": "rbtXFqZ1VOhX9Lmv",
+  "tags": []
+}
